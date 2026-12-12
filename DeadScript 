@@ -5,5 +5,14 @@ variable :: ""
 
 move()-() = move directions of something
 
+loop in = make a loop
+
+end = End the program or loop
+
+thesenumbers(X+X) = add numbers
+
+printintheboxtheresult = enter the sum result
+
+
 
 
