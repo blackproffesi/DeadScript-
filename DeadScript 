@@ -1,0 +1,9 @@
+programming language:DeadScript 
+printinthebox("") = print something
+
+variable :: ""
+
+move()-() = move directions of something
+
+
+
